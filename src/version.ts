@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 
 /** 本包 / 仓库 / 安装 spec（CLI update 与 UI 共用同一事实源）。 */
 export const PACKAGE_NAME = "dsh-skill-mcp-panel";
-export const REPO_SLUG = "Fishquito7/dsh-skill-mcp-panel";
+export const REPO_SLUG = "HaoyueQin/dsh-skill-mcp-panel";
 export const INSTALL_SPEC = `github:${REPO_SLUG}`;
 export const RELEASES_LATEST_URL = `https://api.github.com/repos/${REPO_SLUG}/releases/latest`;
 

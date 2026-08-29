@@ -24,7 +24,7 @@ A DSH plugin for managing skills right from the web UI and terminal
 1. Install the package (its bundle layer auto-mounts it — no config editing)
 
    ```bash
-   dsh plugin --profile web add https://github.com/Fishquito7/dsh-skill-mcp-panel/releases/download/v2.0.1/dsh-skill-mcp-panel-2.0.1.tgz
+   dsh plugin --profile web add https://github.com/HaoyueQin/dsh-skill-mcp-panel/releases/download/v2.0.2/dsh-skill-mcp-panel-2.0.2.tgz
    ```
 
    > Prefer the release tarball: no git involved, no pnpm v11 build-script
@@ -34,7 +34,7 @@ A DSH plugin for managing skills right from the web UI and terminal
    > under `allowBuilds` in the profile's `pnpm-workspace.yaml` and re-run):
    >
    > ```bash
-   > dsh plugin --profile web add github:Fishquito7/dsh-skill-mcp-panel
+   > dsh plugin --profile web add github:HaoyueQin/dsh-skill-mcp-panel
    > ```
 
 2. Restart the gateway
